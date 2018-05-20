@@ -38,7 +38,8 @@ Next, open up Eclipse and set the workspace to the folder which you cloned.
 
 Once Eclipse loads, right click in the project explorer and click "Import" then "Gradle Project".
 
-![](https://i.imgur.com/pxAVrfF.png) ![](https://i.imgur.com/N36owMO.png)
+![](https://i.imgur.com/tsphzIG.png) 
+![](https://i.imgur.com/N36owMO.png)
 
 Hit next until you you prompted to input a root directory. Set the root directory to the "nantgarth-client" folder in the root of your clone.
 
